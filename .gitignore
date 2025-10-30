@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.so
+*.o
+*.a
+*.dll
+*.exe
+*.log
+backtest_report.csv
+backtest_report.png
+.DS_Store
